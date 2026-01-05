@@ -1,0 +1,13 @@
+bin
+.vscode
+.DS_Store
+node_modules
+dist
+.env
+coverage
+.idea
+*.log
+*.tmp
+*.bak
+*.swp
+*.lock
